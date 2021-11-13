@@ -15,4 +15,4 @@ Welcome to the 2021-2-graphics wiki!
 
 <img width="948" alt="스크린샷 2021-11-13 오후 11 31 22" src="https://user-images.githubusercontent.com/62235186/141647597-1b4a9e47-67a5-4013-8410-553d69da743a.png">
 
-##If you reach 7777 points, you **Win**!
+## If you reach 7777 points, you **Win**!
