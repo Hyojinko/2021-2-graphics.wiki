@@ -11,8 +11,8 @@ Welcome to the 2021-2-graphics wiki!
 
 ## GLTF cat model runs through space avoiding random obstacles.
   ### It is a running action game in which a cat that has left for space due to environmental
-pollution runs to avoid garbage flying from earth. It is a game that contains the meaning of
-protecting the environment and animals.
+  ### pollution runs to avoid garbage flying from earth. It is a game that contains the meaning of
+  ### protecting the environment and animals.
   ### Control the cat's movement with the arrow keys (left or right)
   ### Press the key '2'. Then, the view will change
   ### Watch out!! The more the game goes on, the faster the cat will run!!
